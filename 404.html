@@ -4,29 +4,145 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#F5F0E6" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
-    <link rel="icon" href="./favicon.ico" sizes="any" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://i.ytimg.com; media-src 'self' blob: https:; frame-src https://www.youtube-nocookie.com; connect-src 'self' data: blob: https://firestore.googleapis.com https://firebase.googleapis.com https://firebaseinstallations.googleapis.com https://*.googleapis.com wss://*.firebaseio.com; object-src 'none'; base-uri 'self';"
-    />
-    <script src="./theme-init.js"></script>
-    <meta
-      name="description"
-      content="Nikita Miroshnichenko — табулатуры на гитарные аранжировки, видео с YouTube-канала и работы по записи гитары и фонограмм."
-    />
-    <title>Nikita Miroshnichenko — Табулатуры на гитарные аранжировки</title>
-    <script type="module" crossorigin src="/assets/index-DAhD98ft.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/vendor-B9xKrgmG.js">
-    <link rel="modulepreload" crossorigin href="/assets/firebase-CStyaLcF.js">
-    <link rel="modulepreload" crossorigin href="/assets/motion-DBd_dYJ0.js">
-    <link rel="modulepreload" crossorigin href="/assets/alphaTab.core-Cg9RM6aT.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-C8AAq4fo.css">
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <title>404 — Nikita Miroshnichenko</title>
+    <style>
+      :root {
+        --bg: #f5f0e6;
+        --surface: #fcf9f2;
+        --ink: #1a1714;
+        --ink-muted: #6e6559;
+        --border: rgba(26, 23, 20, 0.14);
+        --accent: #185e5a;
+        --accent-ink: #f5f0e6;
+        --bronze: #a07443;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #110f0c;
+          --surface: #1a1713;
+          --ink: #f4eee3;
+          --ink-muted: #9f9484;
+          --border: rgba(244, 238, 227, 0.12);
+          --accent: #6ec4bc;
+          --accent-ink: #0f1413;
+          --bronze: #d2a167;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background-color: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      }
+      .card {
+        position: relative;
+        width: min(560px, 100%);
+        padding: 56px 36px;
+        text-align: center;
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        overflow: hidden;
+      }
+      .rosette {
+        position: absolute;
+        top: -90px;
+        right: -90px;
+        width: 240px;
+        height: 240px;
+        pointer-events: none;
+        opacity: 0.45;
+      }
+      .code {
+        display: inline-block;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.86rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        color: var(--bronze);
+        padding: 5px 12px;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+      }
+      h1 {
+        margin: 18px 0 10px;
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: clamp(2rem, 5vw, 2.75rem);
+        line-height: 1.08;
+        font-weight: 700;
+      }
+      p {
+        margin: 0 auto 28px;
+        max-width: 38ch;
+        color: var(--ink-muted);
+        font-size: 0.96rem;
+        line-height: 1.55;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+      }
+      a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 0 22px;
+        border-radius: 10px;
+        font-size: 0.92rem;
+        font-weight: 600;
+        text-decoration: none;
+        border: 1px solid transparent;
+        transition: opacity 0.15s ease;
+      }
+      a:hover {
+        opacity: 0.88;
+      }
+      .primary {
+        background-color: var(--accent);
+        color: var(--accent-ink);
+      }
+      .secondary {
+        border-color: var(--border);
+        color: var(--ink);
+        background-color: transparent;
+      }
+      .brand {
+        margin-top: 28px;
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 0.92rem;
+        color: var(--ink-muted);
+      }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <main class="card">
+      <svg class="rosette" viewBox="0 0 240 240" fill="none" aria-hidden="true">
+        <circle cx="120" cy="120" r="108" stroke="currentColor" stroke-opacity="0.22" />
+        <circle cx="120" cy="120" r="94" stroke="var(--accent)" stroke-opacity="0.55" stroke-width="1.2" />
+        <circle cx="120" cy="120" r="82" stroke="var(--bronze)" stroke-opacity="0.5" stroke-dasharray="3 6" />
+        <circle cx="120" cy="120" r="64" stroke="currentColor" stroke-opacity="0.16" />
+      </svg>
+      <span class="code">404</span>
+      <h1>Страница не найдена</h1>
+      <p>Возможно, ссылка устарела или аранжировка была перемещена.</p>
+      <div class="actions">
+        <a class="primary" href="/">К каталогу табов</a>
+        <a class="secondary" href="/#videos">Смотреть видео</a>
+      </div>
+      <div class="brand">Nikita Miroshnichenko · tabsguitar.pro</div>
+    </main>
   </body>
 </html>
